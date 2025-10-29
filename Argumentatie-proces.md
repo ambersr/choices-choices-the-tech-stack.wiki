@@ -8,15 +8,14 @@ Ik heb onderzoek gedaan naar 3 verschillende techstacks. Tijdens de verschillend
 
 **Ondersteunende argumenten (nevenschikkend):**
 
-- A: Performance verbeteringen zijn standaard ingebouwd → snelle websites voor AdConnect.
-- B: Goede ontwikkelmogelijkheden → sneller itereren en productiever team.
-- C: File-based routing → eenvoudig routes aanmaken zonder veel configuratie.
-- D: Layouts en nested routes → makkelijk structuur opbouwen zonder complexe router-logica.
+- A: Performance verbeteringen zijn standaard ingebouwd = snellere pagina's
+- B: Goede ontwikkel mogelijkheden = sneller itereren
+- C: File based routing = eenvoudig routes aanmaken zonder veel configuratie.
+- D: Layouts en nested routes = makkelijk structuur opbouwen zonder complexe router logica.
 
 **Tegenargumenten en weerlegging (onderschikkend):**
 
-- E: Nieuwe tool, veel ontwikkeling → dit betekent juist dat het actief onderhouden wordt en nieuwe features beschikbaar komen.
-- F: Minder gedeelde kennis → de officiële documentatie is uitgebreid en de community groeit snel; leren gaat relatief snel door de eenvoudige syntax.
+- F: Minder gedeelde kennis 
 
                   Standpunt
         ------------------------------
