@@ -30,6 +30,8 @@ Op basis van deze bevindingen zal ik beargumenteren welke techstack het meest ge
 - C: Vereist meer setup en kennis dan bijvoorbeeld Eleventy.  
 - D: Interactieve elementen vertragen de website in oude browsers of op traag netwerk. 
 
+## Uitwerking 
+
 In Figma heb ik de argumenten voor en de tegenargumenten verder uitgewerkt in Figma:
 
 [Link naar Figma document
