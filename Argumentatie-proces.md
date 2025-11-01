@@ -19,4 +19,4 @@ Ik heb onderzoek gedaan naar 3 verschillende techstacks. Tijdens de verschillend
 
 In Figma heb ik dit verder uitgewerkt en gepresenteerd:
 
-<img width="1200" alt="image" src="https://github.com/user-attachments/assets/056c92ef-2618-429a-b026-2e73d74d6e46" />
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/f30f03b7-ca02-461d-8a88-9e1a8657c389" />
