@@ -1,6 +1,19 @@
+## Onderzoek techstacks
+
+Ik heb drie verschillende techstacks onderzocht. Tijdens dit onderzoek heb ik gekeken hoe elke techstack wordt ingezet, en wat de bijbehorende voor en nadelen zijn.
+
+Geëxperimenteerd met de techstacks in de volgende repositories:
+- [Experiment Eleventy](https://github.com/ambersr/expriment-eleventy)
+- [Experiment React/Next](https://github.com/ambersr/experiment-react-next)
+- [Experiment Vue/Nuxt](https://github.com/ambersr/experiment-vue-nuxt?tab=readme-ov-file#experiment-vuenuxt)
+
+Op basis van deze bevindingen zal ik beargumenteren welke techstack het meest geschikt is voor mijn project AdConnect.
+
+---
+
 ## Argumentatie beste techstack voor AdConnect
 
-Ik heb onderzoek gedaan naar 3 verschillende techstacks. Tijdens de verschillende onderzoeken heb ik gekeken hoe de verschillende techstacks worden in gezet en wat hiervoor de voordelen en nadelen zijn. Aan de hand mijn onderzoeken ga ik beargumenteren welke techstack ik ideaal vindt voor mijn project (AdConnect).
+### Standpunt
 
 **Standpunt:** React met Next.JS is de meest geschikte techstack voor AdConnect.
 
