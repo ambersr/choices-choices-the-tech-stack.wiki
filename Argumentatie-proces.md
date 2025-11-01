@@ -2,35 +2,21 @@
 
 Ik heb onderzoek gedaan naar 3 verschillende techstacks. Tijdens de verschillende onderzoeken heb ik gekeken hoe de verschillende techstacks worden in gezet en wat hiervoor de voordelen en nadelen zijn. Aan de hand mijn onderzoeken ga ik beargumenteren welke techstack ik ideaal vindt voor mijn project (AdConnect).
 
-**Standpunt:** De ideale techstack voor het team AdConnect is SvelteKit in combinatie met Node JS.
+**Standpunt:** React met Next.JS is de meest geschikte techstack voor AdConnect.
 
 ### Argumenten
 
-**Ondersteunende argumenten (nevenschikkend):**
+**Argumenten voor**
 
-- A: Performance verbeteringen zijn standaard ingebouwd = snellere pagina's
-- B: Goede ontwikkel mogelijkheden = sneller itereren
-- C: File based routing = eenvoudig routes aanmaken zonder veel configuratie.
-- D: Layouts en nested routes = makkelijk structuur opbouwen zonder complexe router logica.
+- A: Next.JS biedt Server Side rendering, waardoor pagina’s snel laden en goed vindbaar zijn in zoekmachines (SEO)
+- B: React en Next.JS hebben een grote community (veel documentatie)
+- C: Gemakkelijk content toevoegen door Content Management beheerders zonder dat ze in de code moeten
+- D: Next.JS geschikt voor dynamische content of interactieve functies.  
 
-**Tegenargumenten en weerlegging (onderschikkend):**
+**Tegenargumenten** 
+- C: Vereist meer setup en kennis dan bijvoorbeeld Eleventy.  
+- D: Interactieve elementen vertragen de website in oude browsers of op traag netwerk. 
 
-- F: Minder gedeelde kennis 
+In Figma heb ik dit verder uitgewerkt en gepresenteerd:
 
-                  Standpunt
-        ------------------------------
-        SvelteKit is de ideale keuze
-             voor AdConnect
-        ------------------------------
-                    |
-        ---------------------------------
-        |               |               |
-       A                B               C
-        |
-        D
-        |
-   -----------------------
-   |                     |
-  E                      F
-
-
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/056c92ef-2618-429a-b026-2e73d74d6e46" />
