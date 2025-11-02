@@ -21,7 +21,7 @@ Op basis van deze bevindingen zal ik beargumenteren welke techstack ik het meest
 
 **Argumenten voor**
 
-- A: Next.JS biedt Server Side rendering, waardoor pagina’s snel laden en goed vindbaar zijn in zoekmachines (SEO)
+- A: Next.JS biedt Server Side rendering, waardoor pagina’s snel laden en goed vindbaar zijn (SEO)
 - B: React en Next.JS hebben een grote community (veel documentatie)
 - C: Gemakkelijk content toevoegen door Content Management beheerders zonder dat ze in de code moeten
 - D: Next.JS geschikt voor dynamische content of interactieve functies.  
