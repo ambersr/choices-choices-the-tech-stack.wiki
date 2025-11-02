@@ -1,13 +1,13 @@
 ## Onderzoek techstacks
 
-Ik heb drie verschillende techstacks onderzocht. Tijdens dit onderzoek heb ik gekeken hoe elke techstack wordt ingezet, en wat de bijbehorende voor en nadelen zijn.
+Ik heb 3 verschillende techstacks onderzocht. Tijdens dit onderzoek heb ik gekeken hoe elke techstack wordt ingezet en wat de bijbehorende voor en nadelen zijn.
 
 Geëxperimenteerd met de techstacks in de volgende repositories:
 - [Experiment Eleventy](https://github.com/ambersr/expriment-eleventy)
 - [Experiment React/Next](https://github.com/ambersr/experiment-react-next)
 - [Experiment Vue/Nuxt](https://github.com/ambersr/experiment-vue-nuxt?tab=readme-ov-file#experiment-vuenuxt)
 
-Op basis van deze bevindingen zal ik beargumenteren welke techstack het meest geschikt is voor mijn project AdConnect.
+Op basis van deze bevindingen zal ik beargumenteren welke techstack ik het meest geschikt vind voor mijn project AdConnect.
 
 ---
 
